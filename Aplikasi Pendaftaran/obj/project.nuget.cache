@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "12MA0kox2gJesEsWyZvfw/JgqI0i95TrDstO9/FMKDiOTE/M0yYF1mcj6GBuxFSXKKDu82VUtZ28GjevQcMPQg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ACER\\Documents\\Sekolah\\Kuliah\\Tugas\\Program\\CRUD\\Aplikasi Pendaftaran\\Aplikasi Pendaftaran\\Aplikasi Pendaftaran.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ACER\\.nuget\\packages\\system.data.odbc\\7.0.0\\system.data.odbc.7.0.0.nupkg.sha512",
+    "C:\\Users\\ACER\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "C:\\Users\\ACER\\.nuget\\packages\\system.text.encoding.codepages\\7.0.0\\system.text.encoding.codepages.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

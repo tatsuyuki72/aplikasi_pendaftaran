@@ -1,0 +1,25 @@
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\Aplikasi Pendaftaran.exe
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\Aplikasi Pendaftaran.deps.json
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\Aplikasi Pendaftaran.runtimeconfig.json
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\Aplikasi Pendaftaran.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\Aplikasi Pendaftaran.pdb
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\System.Data.Odbc.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\System.Text.Encoding.CodePages.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\runtimes\freebsd\lib\net6.0\System.Data.Odbc.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\runtimes\linux\lib\net6.0\System.Data.Odbc.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\runtimes\osx\lib\net6.0\System.Data.Odbc.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.Odbc.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Text.Encoding.CodePages.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi Pendaftaran.csproj.AssemblyReference.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi_Pendaftaran.Form1.resources
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi Pendaftaran.csproj.GenerateResource.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi Pendaftaran.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi Pendaftaran.AssemblyInfoInputs.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi Pendaftaran.AssemblyInfo.cs
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi Pendaftaran.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi Pendaftaran.csproj.CopyComplete
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi Pendaftaran.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\refint\Aplikasi Pendaftaran.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi Pendaftaran.pdb
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\Aplikasi Pendaftaran.genruntimeconfig.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\CRUD\Aplikasi Pendaftaran\Aplikasi Pendaftaran\obj\Debug\net6.0-windows\ref\Aplikasi Pendaftaran.dll
